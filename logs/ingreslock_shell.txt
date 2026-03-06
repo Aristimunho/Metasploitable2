@@ -1,0 +1,9 @@
+root@metasploitable:/# uid=0(root) gid=0(root) groups=0(root)
+root@metasploitable:/# Linux metasploitable 2.6.24-16-server #1 SMP Thu Apr 10 13:58:00 UTC 2008 i686 GNU/Linux
+root@metasploitable:/# root
+root@metasploitable:/# metasploitable
+root@metasploitable:/# /
+root@metasploitable:/# Desktop
+reset_logs.sh
+vnc.log
+root@metasploitable:/# 

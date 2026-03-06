@@ -1,0 +1,14 @@
+# PostgreSQL access
+Command:
+```bash
+PGPASSWORD=postgres psql -h 192.168.100.227 -U postgres -c 'SELECT datname FROM pg_database;'
+```
+Output:
+```
+datname
+-----------
+template1
+template0
+postgres
+(3 rows)
+```

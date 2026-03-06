@@ -1,0 +1,8 @@
+# smbclient //192.168.100.227/tmp -N -c 'ls'
+Anonymous login successful
+  .                                   D        0  Tue Mar  3 13:50:11 2026
+  ..                                 DR        0  Sun May 20 11:36:12 2012
+  .ICE-unix                          DH        0  Tue Mar  3 05:47:39 2026
+  .X11-unix                          DH        0  Tue Mar  3 05:47:48 2026
+  4956.jsvc_up                        R        0  Tue Mar  3 05:47:52 2026
+  .X0-lock                           HR       11  Tue Mar  3 05:47:48 2026

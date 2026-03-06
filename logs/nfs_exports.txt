@@ -1,0 +1,10 @@
+# NFS exports
+Command:
+```bash
+/usr/sbin/showmount -e 192.168.100.227
+```
+Output:
+```
+Export list for 192.168.100.227:
+/ *
+```

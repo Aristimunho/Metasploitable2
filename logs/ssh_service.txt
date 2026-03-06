@@ -1,0 +1,6 @@
+Command: sshpass -p service ssh -oStrictHostKeyChecking=no -oUserKnownHostsFile=/tmp/service_known_hosts -oHostKeyAlgorithms=+ssh-rsa -oPubkeyAcceptedKeyTypes=+ssh-rsa service@192.168.100.227 "id && hostname && uname -a"
+Output:
+uid=1002(service) gid=1002(service) groups=1002(service)
+metasploitable
+Linux metasploitable 2.6.24-16-server #1 SMP Thu Apr 10 13:58:00 UTC 2008 i686 GNU/Linux
+Timestamp: 2026-03-04 05:38

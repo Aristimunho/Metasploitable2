@@ -1,0 +1,23 @@
+# Samba share enumeration
+Command:
+```bash
+smbclient -L //192.168.100.227 -N
+```
+Output:
+```
+Anonymous login successful
+
+	Sharename       Type      Comment
+	---------       ----      -------
+	print$          Disk      Printer Drivers
+	tmp             Disk      oh noes!
+	opt             Disk      
+	IPC$            IPC       IPC Service (metasploitable server (Samba 3.0.20-Debian))
+	ADMIN$          IPC       IPC Service (metasploitable server (Samba 3.0.20-Debian))
+Reconnecting with SMB1 for workgroup listing.
+Anonymous login successful
+
+	Workgroup            Master
+	---------            -------
+	WORKGROUP            METASPLOITABLE
+```

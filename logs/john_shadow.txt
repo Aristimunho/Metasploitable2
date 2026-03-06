@@ -1,0 +1,11 @@
+# Hash cracking (John the Ripper)
+Command:
+```bash
+/usr/sbin/john --wordlist=/usr/share/wordlists/rockyou.txt loot/unshadowed.txt
+/usr/sbin/john --show loot/unshadowed.txt
+```
+Recovered:
+- sys : batman
+- klog : 123456789
+- service : service
+Status: 3/7 hashes cracked (others pending larger wordlists).

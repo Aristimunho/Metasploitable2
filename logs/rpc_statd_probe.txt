@@ -1,0 +1,9 @@
+# rpc.statd probe (2026-03-04 06:07)
+Command:
+```
+rpcinfo -u 192.168.100.227 status
+```
+Output:
+```
+program 100024 version 1 ready and waiting
+```

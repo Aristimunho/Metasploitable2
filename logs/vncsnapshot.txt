@@ -1,0 +1,15 @@
+Command: vncsnapshot -passwd logs/vnc_passwd.bin 192.168.100.227:0 assets/vnc_desktop_20260304.jpg
+Timestamp: 2026-03-04 05:02
+Output:
+VNC server supports protocol version 3.3 (viewer 3.3)
+VNC authentication succeeded
+Desktop name "root's X desktop (metasploitable:0)"
+Connected to VNC server, using protocol version 3.3
+VNC server default format:
+  32 bits per pixel.
+  Least significant byte first in each pixel.
+  True colour: max red 255 green 255 blue 255, shift red 16 green 8 blue 0
+  32 bits per pixel.
+  Least significant byte first in each pixel.
+  True colour: max red 255 green 255 blue 255, shift red 0 green 8 blue 16
+Image saved from (local host) 1024x768 screen to assets/vnc_desktop_20260304.jpg using 1024x768+0+0 rectangle

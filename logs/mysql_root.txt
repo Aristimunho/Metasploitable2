@@ -1,0 +1,16 @@
+# MySQL root access (no password)
+Command:
+```bash
+mysql -h 192.168.100.227 -uroot --skip-ssl -e "SHOW DATABASES;"
+```
+Output:
+```
+Database
+information_schema
+dvwa
+metasploit
+mysql
+owasp10
+tikiwiki
+tikiwiki195
+```

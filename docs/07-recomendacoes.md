@@ -1,12 +1,12 @@
 [← Voltar ao Relatório Principal](../README.md)
 
----
+
 
 # 07 — Recomendações e Remediação
 
 > *"Do caos à ordem — plano de ação priorizado para proteger o sistema."*
 
----
+
 
 ## Plano de Remediação Priorizado
 

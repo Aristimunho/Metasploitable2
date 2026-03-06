@@ -1,18 +1,11 @@
 [← Voltar ao Relatório Principal](../README.md)
 
----
+
 
 # 02 — Backdoors & Shells Root
 
 > *"6 portas de entrada diretas para root — sem precisar de senha."*
 
-<p>
-  <img src="https://img.shields.io/badge/SEVERIDADE-CRÍTICA-black?style=for-the-badge" alt="Crítico"/>
-  <img src="https://img.shields.io/badge/SHELLS_ROOT-6-black?style=for-the-badge&logo=gnometerminal&logoColor=lime" alt="6 shells"/>
-  <img src="https://img.shields.io/badge/AUTENTICAÇÃO-NENHUMA-black?style=for-the-badge" alt="Sem auth"/>
-</p>
-
----
 
 ## Resumo de Backdoors
 
@@ -27,7 +20,7 @@
 
 ---
 
-## 🔓 1 — vsftpd 2.3.4 (Smiley Backdoor)
+##1 — vsftpd 2.3.4 (Smiley Backdoor)
 
 > Um `:)` no campo de usuário abre o portal.
 
@@ -60,12 +53,12 @@ metasploitable
 /
 ```
 
-### 📸 Prova Visual
+### Prova Visual
 
 ![vsftpd root shell](../assets/vsftpd-root-shell.png)
 
 <details>
-<summary>📋 <b>Revalidação — Março 2026 05:34</b></summary>
+<summary><b>Revalidação — Março 2026 05:34</b></summary>
 
 ```
 # FTP trigger
@@ -83,11 +76,11 @@ metasploitable
 
 </details>
 
-> 📄 Evidência: [`logs/vsftpd_shell.txt`](../logs/vsftpd_shell.txt)
+> Evidência: [`logs/vsftpd_shell.txt`](../logs/vsftpd_shell.txt)
 
 ---
 
-## 🔓 2 — ingreslock Bindshell (1524/tcp)
+## 2 — ingreslock Bindshell (1524/tcp)
 
 > Porta 1524 já vem com root shell pré-spawned — basta conectar.
 
@@ -121,7 +114,7 @@ Desktop  reset_logs.sh  vnc.log
 
 ---
 
-## 🔓 3 — Samba usermap_script (CVE-2007-2447)
+## 3 — Samba usermap_script (CVE-2007-2447)
 
 > Injeção de comando via mapeamento de nomes de usuário no SMB.
 
@@ -153,15 +146,15 @@ Linux metasploitable 2.6.24-16-server ... i686 GNU/Linux
 whoami -> root
 ```
 
-### 📸 Prova Visual
+### Prova Visual
 
 ![Samba root shell](../assets/samba-root.png)
 
-> 📄 Evidência: [`logs/samba_usermap.txt`](../logs/samba_usermap.txt)
+> Evidência: [`logs/samba_usermap.txt`](../logs/samba_usermap.txt)
 
 ---
 
-## 🔓 4 — UnrealIRCd 3.2.8.1 Backdoor
+## 4 — UnrealIRCd 3.2.8.1 Backdoor
 
 > Backdoor embutido no código-fonte do IRC daemon — executa comandos via prefixo `AB;`.
 
@@ -193,15 +186,15 @@ whoami -> root
 uname -a -> Linux metasploitable 2.6.24-16-server ... i686 GNU/Linux
 ```
 
-### 📸 Prova Visual
+### Prova Visual
 
 ![UnrealIRCd root](../assets/unreal-root.png)
 
-> 📄 Evidência: [`logs/unrealircd_backdoor.txt`](../logs/unrealircd_backdoor.txt)
+> Evidência: [`logs/unrealircd_backdoor.txt`](../logs/unrealircd_backdoor.txt)
 
 ---
 
-## 🔓 5 — distccd (CVE-2004-2687)
+## 5 — distccd (CVE-2004-2687)
 
 > Compilador distribuído aceita execução de comandos arbitrários sem autenticação.
 
@@ -249,7 +242,7 @@ msfconsole -q -x "
 
 ---
 
-## 🔓 6 — R-services (rshd/rlogin)
+## 6 — R-services (rshd/rlogin)
 
 > Serviços legados de acesso remoto **sem autenticação** — root via `rsh`.
 
@@ -274,7 +267,7 @@ metasploitable
 /root
 ```
 
-> 📄 Evidência: [`logs/rsh_root.txt`](../logs/rsh_root.txt)
+> Evidência: [`logs/rsh_root.txt`](../logs/rsh_root.txt)
 
 ---
 

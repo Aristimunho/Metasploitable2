@@ -1,18 +1,11 @@
 [← Voltar ao Relatório Principal](../README.md)
 
----
 
 # 06 — Desktop Remoto (VNC + X11)
 
 > *"Captura completa do desktop root — como se estivéssemos sentados na frente da máquina."*
 
-<p>
-  <img src="https://img.shields.io/badge/SEVERIDADE-MÉDIA/ALTA-orange?style=for-the-badge" alt="Médio/Alto"/>
-  <img src="https://img.shields.io/badge/VNC-senha_cracked-red?style=for-the-badge" alt="VNC"/>
-  <img src="https://img.shields.io/badge/X11-cookie_replay-red?style=for-the-badge" alt="X11"/>
-</p>
 
----
 
 ## Resumo
 

@@ -1,18 +1,11 @@
 [← Voltar ao Relatório Principal](../README.md)
 
----
 
 # 05 — Dados Expostos
 
 > *"Quando os dados saem sem resistência — NFS, MySQL, PostgreSQL e mais."*
 
-<p>
-  <img src="https://img.shields.io/badge/SEVERIDADE-ALTA-orange?style=for-the-badge" alt="Alto"/>
-  <img src="https://img.shields.io/badge/DATABASES-5_expostos-red?style=for-the-badge" alt="5 DBs"/>
-  <img src="https://img.shields.io/badge/DADOS-passwd_+_shadow-black?style=for-the-badge" alt="Dados"/>
-</p>
 
----
 
 ## Resumo de Exposição
 

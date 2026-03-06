@@ -1,18 +1,11 @@
 [← Voltar ao Relatório Principal](../README.md)
 
----
+
 
 # 03 — Credenciais e Acesso Lateral
 
 > *"Uma senha reutilizada é a chave de todas as portas."*
 
-<p>
-  <img src="https://img.shields.io/badge/SEVERIDADE-ALTA-orange?style=for-the-badge" alt="Alto"/>
-  <img src="https://img.shields.io/badge/CONTAS-7_comprometidas-red?style=for-the-badge" alt="7 contas"/>
-  <img src="https://img.shields.io/badge/MÉTODO-Brute_Force_+_Reuse-yellow?style=for-the-badge" alt="Método"/>
-</p>
-
----
 
 ## Mapa de Credenciais Comprometidas
 
@@ -176,42 +169,7 @@ Status: 3/7 hashes cracked
 
 ## Fluxo de Movimentação Lateral
 
-```mermaid
-%%{init: {'theme': 'dark', 'themeVariables': {'primaryColor': '#0d1117', 'lineColor': '#00ff41', 'primaryTextColor': '#c9d1d9'}}}%%
-graph TD
-    HYD["🔨 Hydra<br/>FTP Brute Force"] -->|msfadmin| FTP["📁 FTP :21"]
-    HYD -->|postgres| FTP
-    HYD -->|service| FTP
-    
-    FTP -->|"credential reuse"| SSH["🔐 SSH :22"]
-    FTP -->|"credential reuse"| TEL["📟 Telnet :23"]
-    FTP -->|"credential reuse"| PG["🐘 PostgreSQL :5432"]
-    
-    NFS["📂 NFS :2049<br/>/ exportado"] -->|"/etc/shadow"| JOHN["💀 John the Ripper"]
-    JOHN -->|"sys:batman"| SSH
-    JOHN -->|"klog:123456789"| SYSTEM["⚙️ Sistema"]
-    JOHN -->|"service:service"| SSH
-    
-    DEFAULT["📋 Credenciais Padrão"] -->|"tomcat:tomcat"| TOMCAT["☕ Tomcat :8180"]
-    DEFAULT -->|"admin:password"| DVWA["🌐 DVWA :80"]
-    DEFAULT -->|"root:sem senha"| MYSQL["🐬 MySQL :3306"]
-    
-    style HYD fill:#0d1117,stroke:#f0883e,color:#f0883e,stroke-width:2px
-    style JOHN fill:#0d1117,stroke:#ff0033,color:#ff0033,stroke-width:2px
-    style DEFAULT fill:#0d1117,stroke:#a371f7,color:#a371f7,stroke-width:2px
-    style FTP fill:#161b22,stroke:#58a6ff,color:#c9d1d9
-    style SSH fill:#161b22,stroke:#58a6ff,color:#c9d1d9
-    style TEL fill:#161b22,stroke:#58a6ff,color:#c9d1d9
-    style PG fill:#161b22,stroke:#58a6ff,color:#c9d1d9
-    style NFS fill:#161b22,stroke:#00ff41,color:#c9d1d9
-    style SYSTEM fill:#161b22,stroke:#58a6ff,color:#c9d1d9
-    style TOMCAT fill:#161b22,stroke:#58a6ff,color:#c9d1d9
-    style DVWA fill:#161b22,stroke:#58a6ff,color:#c9d1d9
-    style MYSQL fill:#161b22,stroke:#58a6ff,color:#c9d1d9
-```
-
 ![Fluxo de Movimentação Lateral](../assets/diagrams/03-credenciais.png)
-
 
 ---
 

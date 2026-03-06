@@ -1,17 +1,11 @@
 [← Voltar ao Relatório Principal](../README.md)
 
----
 
 # 04 — Aplicações Web
 
 > *"Quando a aplicação web é a porta de entrada: do login ao meterpreter."*
 
-<p>
-  <img src="https://img.shields.io/badge/SEVERIDADE-CRÍTICA-red?style=for-the-badge" alt="Crítico"/>
-  <img src="https://img.shields.io/badge/VETORES-4_independentes-black?style=for-the-badge" alt="4 vetores"/>
-</p>
 
----
 
 ## Superfícies Web Exploradas
 
